@@ -1,7 +1,7 @@
 /* Admin panel and desk check-in. Uses the site's colour and font variables from global.css. */
 body[data-page=admin]{background:#f4f1ee}
-.adm{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
-.adm-side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:8px;background:var(--mx);color:rgba(255,255,255,.82);padding:20px 14px}
+.adm{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:calc(100vh / var(--z,1))}
+.adm-side{position:sticky;top:0;height:calc(100vh / var(--z,1));display:flex;flex-direction:column;gap:8px;background:var(--mx);color:rgba(255,255,255,.82);padding:20px 14px}
 .adm-brand{display:flex;align-items:center;gap:10px;text-decoration:none;padding:6px 8px 18px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:10px}
 .adm-brand img{width:96px;height:auto;background:#fff;border-radius:10px;padding:4px 6px}
 .adm-brand span{font:700 15px var(--h);color:#fff;letter-spacing:.02em}
@@ -94,7 +94,7 @@ body[data-page=admin]{background:#f4f1ee}
 .adm-toast{padding:12px 16px;border-radius:12px;background:#12261a;color:#fff;font-size:15px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);animation:admslide .3s}
 .adm-toast.err{background:#912018}
 /* login and check-in */
-.adm-login{min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(1200px 600px at 80% -10%,#fde9b0 0,transparent 60%),linear-gradient(160deg,#fff,#f4ede8)}
+.adm-login{min-height:calc(100vh / var(--z,1));display:grid;place-items:center;padding:24px 16px;background:radial-gradient(1200px 600px at 80% -10%,#fde9b0 0,transparent 60%),linear-gradient(160deg,#fff,#f4ede8)}
 .adm-login-card{width:min(420px,100%);background:#fff;border:1px solid var(--rule);border-radius:20px;padding:30px 28px;box-shadow:0 40px 80px -50px rgba(43,10,12,.5);display:grid;gap:10px}
 .adm-login-card.wide{width:min(560px,100%)}
 .adm-login-card img{width:150px;height:auto}

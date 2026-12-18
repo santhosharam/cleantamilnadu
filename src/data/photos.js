@@ -19,3 +19,13 @@ export const GALLERY = [
 // photo shown on each contest card (by registration key) and expo category (by icon)
 export const CONTEST_PHOTO = { shortfilm: 'c-shortfilm', reels: 'c-reels', cleanathon: 'g-sorting', plastathon: 'g-planters', cultural: 'c-cultural', mun: 'c-mun', idea: 'c-idea', pitch: 'c-pitch' }
 export const EXPO_PHOTO = { bin: 'g-bins', drop: 'g-sweeping', loop: 'g-bales' }
+
+// photo on each card of the Register page (by registration key)
+export const REG_PHOTO = {
+  delegate: ['h-agenda', 'A full conference hall during a keynote'],
+  visitor: ['x-expo', 'Visitors browsing stalls at an expo'],
+  roundtable: ['x-showcase', 'Leaders in a small discussion around a whiteboard'],
+  shortfilm: ['x-contests', 'Students cheering together'],
+  showcase: ['c-pitch', 'A founder pitching to an audience'],
+  stall: ['x-expo2', 'An exhibitor stall at a green expo'],
+}

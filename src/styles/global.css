@@ -226,6 +226,13 @@ body.open #menu i{background:transparent}body.open #menu i::before{transform:tra
 .rg small{font:600 13px var(--ui);color:var(--m);transition:color .35s}
 .rg h3{font-size:21px;margin-top:auto}.rg span{color:var(--mut);font-size:15px;transition:color .35s}
 .rg i{position:absolute;top:24px;right:26px;font-style:normal;font-size:22px;transition:transform .3s}.rg a:hover i{transform:translate(4px,-4px)}
+.rg a.has-img{padding:0 0 26px;gap:6px}
+.rg a.has-img>:not(figure){margin-left:24px;margin-right:24px}
+.rg figure{margin:0 0 12px;aspect-ratio:16/10;overflow:hidden;background:var(--soft)}
+.rg figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.rg a:hover figure img{transform:scale(1.06)}
+.rg a.has-img h3{margin-top:2px}
+.rg a.has-img i{top:14px;right:14px;margin:0;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.92);color:var(--m);font-size:18px;box-shadow:0 6px 16px -8px rgba(0,0,0,.4)}
 @media(max-width:900px){.rg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.rg{grid-template-columns:minmax(0,1fr)}}
 .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:56px}
 .how div{padding-top:22px;border-top:2px solid var(--m)}.how b{font:800 15px var(--ui);color:var(--m)}.how h3{font-size:18px;margin:8px 0 6px}.how p{color:var(--mut);font-size:15.5px}
